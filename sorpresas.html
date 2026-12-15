@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Cajas sorpresa de Sucré Cherry para aprovechar excedentes del día.">
+    <title>La Boîte Surprise | Sucré Cherry</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top" class="bakery-page surprise-page">
+    <!-- Encabezado: el carrito se genera desde script.js -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html" aria-current="page">Cajas sorpresa</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Presentación de la colección -->
+        <section class="catalog-hero">
+            <a class="crumb" href="index.html">Inicio /</a>
+            <span class="eyebrow">LA SECONDE CHANCE</span>
+            <h1>La Boîte Surprise <em>Una segunda oportunidad para algo delicioso</em></h1>
+            <p>Rescatamos los excedentes del día que siguen en buen estado. Cada caja es diferente y su contenido depende de la disponibilidad.</p>
+            <span class="ornament">✦</span>
+        </section>
+        <!-- Ofertas: solo el precio vigente lleva la clase price -->
+        <section class="product-grid" aria-label="Cajas sorpresa">
+            <!-- Caja 1 -->
+            <article class="product reveal">
+                <div class="product-visual">
+                    <img src="img/petite-surprise.png" alt="Petite Surprise">
+                    <span class="surprise-badge">50% aprox. DTO.</span>
+                </div>
+                <div class="product-info">
+                    <span class="eyebrow">SURPRISE 01</span>
+                    <h3>Petite Surprise</h3>
+                    <p>Una pequeña selección de 2 a 3 dulces y piezas de panadería.</p>
+                    <div class="surprise-prices">
+                        <del>$9.990</del>
+                        <p class="price">$4.990</p>
+                    </div>
+                    <div class="bakery-quantity" role="group" aria-label="Cantidad de Petite Surprise">
+                        <span>Cantidad</span>
+                        <div class="bakery-stepper">
+                            <button type="button" data-step="-1" aria-label="Disminuir cantidad">−</button>
+                            <output class="bakery-count" aria-live="polite">1</output>
+                            <button type="button" data-step="1" aria-label="Aumentar cantidad">+</button>
+                        </div>
+                    </div>
+                    <a class="login-button" href="contacto.html?producto=sorpresas-1">Consultar disponibilidad ↗</a>
+                </div>
+            </article>
+            <!-- Caja 2 -->
+            <article class="product reveal">
+                <div class="product-visual">
+                    <img src="img/grande-surprise.png" alt="Grande Surprise">
+                    <span class="surprise-badge">50% aprox. DTO.</span>
+                </div>
+                <div class="product-info">
+                    <span class="eyebrow">SURPRISE 02</span>
+                    <h3>Grande Surprise</h3>
+                    <p>Una selección de 4 a 6 piezas variadas para compartir.</p>
+                    <div class="surprise-prices">
+                        <del>$16.990</del>
+                        <p class="price">$8.490</p>
+                    </div>
+                    <div class="bakery-quantity" role="group" aria-label="Cantidad de Grande Surprise">
+                        <span>Cantidad</span>
+                        <div class="bakery-stepper">
+                            <button type="button" data-step="-1" aria-label="Disminuir cantidad">−</button>
+                            <output class="bakery-count" aria-live="polite">1</output>
+                            <button type="button" data-step="1" aria-label="Aumentar cantidad">+</button>
+                        </div>
+                    </div>
+                    <a class="login-button" href="contacto.html?producto=sorpresas-2">Consultar disponibilidad ↗</a>
+                </div>
+            </article>
+            <!-- Caja 3 -->
+            <article class="product reveal">
+                <div class="product-visual">
+                    <img src="img/surprise-familiale.png" alt="Surprise Familiale">
+                    <span class="surprise-badge">50% aprox. DTO.</span>
+                </div>
+                <div class="product-info">
+                    <span class="eyebrow">SURPRISE 03</span>
+                    <h3>Surprise Familiale</h3>
+                    <p>Una selección de 7 a 10 piezas para disfrutar en compañía.</p>
+                    <div class="surprise-prices">
+                        <del>$24.990</del>
+                        <p class="price">$12.490</p>
+                    </div>
+                    <div class="bakery-quantity" role="group" aria-label="Cantidad de Surprise Familiale">
+                        <span>Cantidad</span>
+                        <div class="bakery-stepper">
+                            <button type="button" data-step="-1" aria-label="Disminuir cantidad">−</button>
+                            <output class="bakery-count" aria-live="polite">1</output>
+                            <button type="button" data-step="1" aria-label="Aumentar cantidad">+</button>
+                        </div>
+                    </div>
+                    <a class="login-button" href="contacto.html?producto=sorpresas-3">Consultar disponibilidad ↗</a>
+                </div>
+            </article>
+        </section>
+        <!-- Información sobre conservación y alérgenos -->
+        <section class="about reveal">
+            <h2>Una sorpresa con propósito</h2>
+            <p>Las cajas dependen de los excedentes disponibles. No incluyen productos caducados. Consulta los ingredientes, alérgenos y las instrucciones de conservación antes de comprar.</p>
+            <p>Precios y disponibilidad de demostración; no se realizan pedidos reales.</p>
+            <a class="button" href="contacto.html">Consultar disponibilidad</a>
+        </section>
+    </main>
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+                <a href="recuperacion.html">Recuperar contraseña</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
