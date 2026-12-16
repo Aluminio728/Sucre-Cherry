@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contacto de Sucré Cherry, pastelería de inspiración francesa.">
+    <title>Contacto | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top">
+    <!-- 01. ENCABEZADO: el carrito se añade automáticamente desde script.js -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html">
+                <img src="img/logo.png" alt="Sucré Cherry">
+            </a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="contacto.html" aria-current="page">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="contact-page">
+        <!-- 02. PORTADA DE CONTACTO -->
+        <section class="contact-intro">
+            <span class="eyebrow">NOTRE MAISON • DEPUIS 2023</span>
+            <h1>Hablemos de <em>dulces.</em></h1>
+            <p>Una celebración, un antojo o una idea especial. Nos encantará conocerla.</p>
+            <span class="ornament" aria-hidden="true">✦</span>
+        </section>
+
+        <!-- 03. INFORMACIÓN Y FORMULARIO -->
+        <section class="contact-layout reveal" aria-label="Información de contacto">
+            <div class="contact-details">
+                <span class="eyebrow">BIENVENUE</span>
+                <h2>Visítanos</h2>
+                <h2>Un rincón en el Atlántico.</h2>
+                <p>
+                    Entre América y Europa, un pequeño refugio
+                    de la repostería francesa. (ubicacion ficticia)
+                </p>
+                <div class="contact-detail">
+                    <span class="contact-symbol" aria-hidden="true">◷</span>
+                    <div><h3>Horarios ilustrativos</h3><p>Lunes a sábado · 09:00 a 20:00<br>Domingos · Cerrado por marea alta.</p></div>
+                </div>
+                <div class="contact-detail">
+                    <span class="contact-symbol" aria-hidden="true">✉</span>
+                    <div><h3>Escríbenos</h3><p>Utiliza el formulario de demostración.</p></div>
+                </div>
+                <small class="editor-note">Pastelería ficticia para un proyecto académico.</small>
+            </div>
+            <section class="form-card contact-form">
+                <span class="eyebrow">UN MESSAGE POUR NOUS</span>
+                <h2>Envíanos un mensaje</h2>
+                <p>Cuéntanos qué te gustaría pedir.</p>
+                <!-- Conservamos data-demo, .status y el ID mensaje para script.js. -->
+                <form data-demo="true" method="post">
+                    <div class="contact-fields">
+                        <div>
+                            <label for="nombre">Nombre *</label>
+                            <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Tu nombre" required>
+                        </div>
+                        <div>
+                            <label for="email">Correo electrónico *</label>
+                            <input id="email" name="email" type="email" autocomplete="email" placeholder="nombre@ejemplo.com" required>
+                        </div>
+                    </div>
+                    <label for="mensaje">Tu mensaje *</label>
+                    <textarea id="mensaje" name="mensaje" rows="6" placeholder="Cuéntanos qué producto te interesa…" required></textarea>
+                    <button class="button" type="submit">Enviar consulta ↗</button>
+                    <p class="status" role="status"></p>
+                </form>
+                <p class="form-note">* Campos obligatorios. Formulario de demostración, sin conexión a un servidor.</p>
+            </section>
+        </section>
+
+        <!-- 04. MAPA: coordenadas ficticias en pleno océano Pacífico. -->
+        <section class="contact-location reveal">
+            <span class="eyebrow">OÙ NOUS TROUVER</span>
+            <h2>Un rincón en el Pacífico.</h2>
+            <p>Repostería francesa con vistas al mar. Literalmente.</p>
+            <div class="contact-map">
+                <iframe src="https://maps.google.com/maps?q=39.50,-45.00&z=4&output=embed" title="Mapa de la ubicación ficticia de Sucré Cherry en el océano Pacífico" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            
+            </div>
+            <div class="contact-map-note">
+                <small>Ubicación ficticia. No corresponde a un local real ni es un destino para visitar.</small>
+                <a class="login-button" href="https://www.google.com/maps?q=-23.65,-71.00" target="_blank" rel="noopener noreferrer">Abrir mapa ↗</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 05. PIE DE PÁGINA: conservamos tus enlaces y la ruta de la imagen. -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/milojas.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+                <a href="recuperacion.html">Recuperar contraseña</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
