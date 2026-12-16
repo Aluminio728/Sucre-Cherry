@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Mantenimiento | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body class="maintenance-page">
+    <!-- Identidad de la maison. Conserva el logo original. -->
+    <header class="maintenance-header">
+        <img src="img/logo.png" alt="Sucré Cherry" width="200">
+    </header>
+
+    <!-- Aviso temporal: independiente del catálogo y del carrito. -->
+    <main class="maintenance-main">
+        <section class="maintenance-card" aria-labelledby="maintenance-title">
+            <span class="maintenance-label" id="maintenance-mode">Mantenimiento temporal</span>
+            <h1 id="maintenance-title">Una pequeña pausa.</h1>
+            <p class="maintenance-lead">Volveremos con más momentos dulces.</p>
+            <div class="maintenance-divider" aria-hidden="true"></div>
+            <p>Estamos preparando mejoras en nuestra tienda. Hasta en medio del Atlántico necesitamos una pausa de vez en cuando.</p>
+
+            <div class="maintenance-actions">
+                <button type="button" id="maintenance-check" class="button" hidden>Comprobar disponibilidad</button>
+                <a href="index.html" id="maintenance-back" class="button">Volver a la tienda</a>
+            </div>
+            <p id="maintenance-status" class="maintenance-status" role="status" aria-live="polite"></p>
+            <noscript><p>El modo de demostración necesita JavaScript.</p></noscript>
+        </section>
+    </main>
+
+    <!-- Acceso de recuperación para el proyecto escolar, no un panel privado. -->
+    <footer class="maintenance-footer">
+        <small>© 2023 Sucré Cherry</small>
+        <a href="admin.html">Administración (demo)</a>
+    </footer>
+</body>
+</html>

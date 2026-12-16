@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Personaliza una bandeja mixta de Sucré Cherry.">
+    <title>Bandejas personalizadas | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top" class="tray-page">
+    <!-- Encabezado compartido: carrito y cuenta conservan sus funciones. -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="tray-main" id="bandejas">
+        <section class="catalog-hero">
+            <a class="crumb" href="index.html#coleccion">Inicio /</a>
+            <span class="eyebrow">À PARTAGER</span>
+            <h1>Tu bandeja personalizada<em>Combina tus creaciones favoritas</em></h1>
+            <p>Elige el tamaño de tu bandeja y completa cada espacio con un postre de nuestro catálogo.</p>
+            <span class="ornament" aria-hidden="true">✦</span>
+        </section>
+        <div class="tray-options">
+            <fieldset>
+                <legend>Tamaño de la bandeja</legend>
+                <label><input type="radio" name="tray-size" value="6" checked><span>6 piezas</span></label>
+                <label><input type="radio" name="tray-size" value="12"><span>12 piezas</span></label>
+            </fieldset>
+            <div class="tray-filter">
+                <label for="tray-category">Colección</label>
+                <select class="preferences-theme" id="tray-category">
+                    <option value="todas">Todas las colecciones</option>
+                    <option value="pasteles">Pasteles</option>
+                    <option value="cupcakes">Cupcakes</option>
+                    <option value="eclairs">Éclairs</option>
+                    <option value="temporada">De temporada</option>
+                    <option value="ediciones">Ediciones especiales</option>
+                </select>
+            </div>
+        </div>
+        <div class="tray-layout">
+            <section aria-label="Elige tus postres">
+                <p class="tray-load" role="status">Cargando catálogo…</p>
+                <div class="tray-grid"></div>
+                <p class="tray-empty" hidden>No hay productos disponibles en esta colección.</p>
+            </section>
+            <aside class="tray-summary" aria-labelledby="tray-summary-title">
+                <h2 id="tray-summary-title">Tu selección</h2>
+                <p class="tray-progress" role="status">0 / 6</p>
+                <progress class="tray-meter" value="0" max="6" aria-label="Piezas seleccionadas"></progress>
+                <div class="tray-slots" aria-hidden="true"></div>
+                <ul class="tray-lines"></ul>
+                <div class="tray-total"><span>Total de la bandeja</span><strong>$0</strong></div>
+                <button class="button tray-add" type="button" disabled>Añadir bandeja al carrito ↗</button>
+                <button class="login-button tray-clear" type="button" disabled>Vaciar selección</button>
+                <p class="tray-status" role="status"></p>
+                <p class="tray-note">El carrito mostrará los postres por separado. Precios de demostración, sin cargo adicional por bandeja.</p>
+            </aside>
+        </div>
+        <noscript><p>Activa JavaScript para personalizar tu bandeja.</p></noscript>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="temporada.html">De temporada</a>
+                <a href="comparador.html">Comparador</a>
+                <a href="personalizar.html">Personaliza tu pastel</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="galeria.html">Galería</a>
+                <a href="recomendador.html">Recomendaciones</a>
+                <a href="bandejas.html" aria-current="page">Bandejas personalizadas</a>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+                <a href="preguntas.html">Preguntas frecuentes</a>
+                <a href="reservas.html">Reservar mesa</a>
+                <a href="regalos.html">Tarjetas de regalo</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="perfil.html">Mi perfil</a>
+                <a href="club.html">Club Sucré</a>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Administración de demostración | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body class="admin-page">
+    <!-- Panel académico: no es un área privada ni contiene datos reales. -->
+    <header class="admin-header">
+        <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+        <a href="index.html" class="login-button">← Volver a la tienda</a>
+    </header>
+
+    <main id="admin-demo">
+        <!-- Resumen del catálogo local -->
+        <section class="admin-intro">
+            <h1>Administración</h1>
+            <p>Panel de demostración. Los cambios afectan únicamente a este navegador y no modifican los archivos del proyecto.</p>
+            <div class="admin-metrics">
+                <article><span>Productos</span><strong id="admin-product-count">0</strong></article>
+                <article><span>Disponibles</span><strong id="admin-stock-count">0</strong></article>
+                <article><span>Pedidos de prueba</span><strong id="admin-order-count">0</strong></article>
+            </div>
+        </section>
+
+        <!-- Configuración de precios y existencias -->
+        <section class="admin-section" aria-labelledby="admin-catalog-title">
+            <div class="admin-section-heading">
+                <div>
+                    <h2 id="admin-catalog-title">Gestionar catálogo</h2>
+                    <p>Precios en CLP por pieza, caja o bandeja, según el producto.</p>
+                </div>
+                <button class="login-button" id="admin-reset" type="button">Restaurar catálogo</button>
+            </div>
+            <div class="admin-filters">
+                <label for="admin-category">Colección
+                    <select id="admin-category">
+                        <option value="todos">Todas las colecciones</option>
+                        <option value="pasteles">Pasteles</option>
+                        <option value="cupcakes">Cupcakes</option>
+                        <option value="eclairs">Éclairs</option>
+                        <option value="boulangerie">Boulangerie</option>
+                        <option value="sorpresas">Cajas sorpresa</option>
+                        <option value="temporada">De temporada</option>
+                    </select>
+                </label>
+                <label for="admin-search">Buscar productos
+                    <input id="admin-search" type="search" placeholder="Buscar por nombre…">
+                </label>
+            </div>
+            <p id="admin-loading" role="status">Cargando catálogo…</p>
+            <div class="admin-catalog-list" id="admin-products"></div>
+            <p id="admin-catalog-status" class="admin-status" role="status"></p>
+            <div class="admin-reset-box" id="admin-reset-box" hidden>
+                <p>¿Restaurar todos los precios y disponibilidades originales? Los pedidos registrados no cambiarán.</p>
+                <button id="admin-reset-yes" class="button" type="button">Restaurar</button>
+                <button id="admin-reset-no" class="login-button" type="button">Cancelar</button>
+            </div>
+        </section>
+
+        <!-- Pedidos de prueba guardados en el perfil local -->
+        <section class="admin-section" aria-labelledby="admin-orders-title">
+            <div class="admin-section-heading">
+                <div>
+                    <h2 id="admin-orders-title">Pedidos de prueba</h2>
+                    <p>Consulta y avanza el estado de los pedidos simulados de este navegador.</p>
+                </div>
+                <a href="perfil.html#pedidos" class="login-button">Ver mi perfil</a>
+            </div>
+            <div id="admin-orders" class="admin-orders"></div>
+            <p id="admin-orders-status" class="admin-status" role="status"></p>
+        </section>
+
+        <noscript><p>Activa JavaScript para utilizar el panel de demostración.</p></noscript>
+    </main>
+    <footer>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="index.html">Volver al inicio</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+        <meta content="Sucré Cherry, pastelería de inspiración francesa." name="description">
+        <title>Inicio | Sucré Cherry</title>
+        <!-- Archivos de estilos y comportamiento -->
+        <link href="style.css" rel="stylesheet">
+        <!-- Tipografías de Sucré Cherry -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+        <script defer src="script.js"></script>
+
+    </head>
+    <body id="top">
+        <!-- ENCABEZADO Y NAVEGACIÓN -->
+        <header class="header">
+            <div class="nav-wrap">
+                <!-- Logo de la pastelería -->
+                <a class="logo" href="index.html">
+                    <img alt="Sucré Cherry" src="img/logo.png">
+                </a>
+                <!-- Botón del menú móvil -->
+                <button aria-controls="menu" aria-expanded="false" class="menu-toggle" type="button">Menú ☰</button>
+                <!-- Enlaces del menú principal -->
+                <nav aria-label="Menú principal" id="menu">
+                    <a aria-current="page" href="index.html">Inicio</a>
+                    <a href="pasteles.html">Pasteles</a>
+                    <a href="cupcakes.html">Cupcakes</a>
+                    <a href="eclairs.html">Éclairs</a>
+                    <a href="boulangerie.html">Boulangerie</a>
+                    <a href="sorpresas.html">Cajas sorpresa</a>
+                    <a href="contacto.html">Contacto</a>
+                </nav>
+                <!-- Acceso y registro de usuarios -->
+                <div class="account">
+                    <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                    <a class="button" href="registrarse.html">Registrarse</a>
+                </div>
+            </div>
+        </header>
+    
+    <!-- CONTENIDO PRINCIPAL -->
+        <main>
+    
+        <!-- 01. PORTADA -->
+            <section class="hero">
+                <!-- Texto de bienvenida -->
+                <div class="hero-copy">
+                    <span class="eyebrow">PÂTISSERIE • DEPUIS 2023</span>
+                    <h1>
+                        El arte de
+                        <br>
+                        endulzar
+                        <em>tus momentos.</em>
+                    </h1>
+                    <p>Descubre nuestras creaciones de inspiración francesa, elaboradas con cuidado para convertir cada ocasión en un recuerdo delicioso.</p>
+                    <!-- Botones de la portada -->
+                    <div class="actions">
+                        <a class="button" href="#coleccion">Explorar colección ↗</a>
+                        <a class="login-button" href="carta.html">Ver nuestra carta ↗</a>
+                        <a class="login-button" href="calendario.html">calendario ↗</a>
+                    </div>
+                    <!-- Estadísticas ilustrativas: fuera de .actions para aparecer debajo de los botones -->
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <strong>24+</strong>
+                            <span>Recetas exclusivas</span>
+                        </div>
+                        <div class="stat">
+                            <strong>3</strong>
+                            <span>Años de trayectoria</span>
+                        </div>
+                        <div class="stat">
+                            <strong>100%</strong>
+                            <span>Elaboración artesanal</span>
+                        </div>
+                    </div>
+                    <!-- Firma decorativa -->
+                    <div class="signature">
+                        Hecho con dedicación
+                        <span>✦</span>
+                        Para compartir
+                    </div>
+                </div>
+                <!-- Fotografía principal -->
+                <figure class="hero-photo">
+                    <img alt="Porción de pastel de capas con almendras y café" src="img/cheesecake.png">
+                    <!-- Reseña flotante de ejemplo -->
+                    <div class="floating-review">
+                        <div class="review-stars">★★★★★</div>
+                        <blockquote>«Una pequeña joya de la repostería francesa».</blockquote>
+                        <span>Camille D. · Reseña de ejemplo</span>
+                    </div>
+                    <figcaption>01 / El placer de lo artesanal</figcaption>
+                </figure>
+            </section>
+    
+        <!-- 02. COLECCIÓN DE PRODUCTOS -->
+            <section class="collection" id="coleccion">
+                <span class="eyebrow">NUESTRAS ESPECIALIDADES</span>
+                <h2>Una colección para cada antojo.</h2>
+                <div class="cards">
+                    <!-- Tarjeta de pasteles -->
+                    <article class="reveal" id="pasteles">
+                        <span class="number">01 /</span>
+                        <h3>Pasteles</h3>
+                        <p>Capas de sabor para celebrar momentos especiales.</p>
+                        <a href="pasteles.html">Descubrir colección ↗</a>
+                    </article>
+                    <!-- Tarjeta de cupcakes -->
+                    <article class="reveal" id="cupcakes">
+                        <span class="number">02 /</span>
+                        <h3>Cupcakes</h3>
+                        <p>Pequeñas creaciones para disfrutar y compartir.</p>
+                        <a href="cupcakes.html">Descubrir colección ↗</a>
+                    </article>
+                    <!-- Tarjeta de éclairs -->
+                    <article class="reveal" id="eclairs">
+                        <span class="number">03 /</span>
+                        <h3>Éclairs</h3>
+                        <p>Un clásico francés para una pausa dulce.</p>
+                        <a href="eclairs.html">Descubrir colección ↗</a>
+                    </article>
+                    <!-- Colección 04: Panadería francesa -->
+                    <article class="reveal" id="boulangerie">
+                        <span class="number">04 /</span>
+                        <h3>Boulangerie</h3>
+                        <p>El encanto de la panadería artesanal francesa, recién horneada.</p>
+                        <a href="boulangerie.html">Descubrir colección ↗</a>
+                    </article>
+
+                    <!-- Colección 05: Cajas sorpresa -->
+                    <article class="reveal" id="sorpresas">
+                        <span class="number">05 /</span>
+                        <h3>La Boîte Surprise</h3>
+                        <p>Una selección sorpresa de nuestros excedentes del día a un precio especial.</p>
+                        <a href="sorpresas.html">Descubrir sorpresas ↗</a>
+                    </article>
+                </div>
+            </section>
+    
+        <!-- 03. PEDIDOS ESPECIALES -->
+            <section class="atelier reveal">
+                <div class="ornament">✦</div>
+                <div>
+                    <span class="eyebrow">EL ARTE DE LA REPOSTERÍA</span>
+                    <h2>Un pequeño lujo cotidiano.</h2>
+                    <p>Desde una pausa con café hasta una celebración inolvidable, encuentra una creación para cada momento.</p>
+                </div>
+                <a class="login-button" href="personalizar.html">Personaliza tu pastel</a>
+            </section>
+    
+        <!-- 04. HISTORIA DE LA PASTELERÍA -->
+            <section class="about reveal" id="historia">
+                <span class="eyebrow">LA MAISON SUCRÉ CHERRY</span>
+                <h2>La dulzura está en los detalles.</h2>
+                <p>Nos especializamos en pasteles y creaciones de repostería, con ingredientes de calidad y atención a cada detalle. Cuéntanos qué imaginas para tu próxima celebración.</p>
+                <a class="button" href="contacto.html">Conversemos</a>
+            </section>
+    
+        <!-- ELABORACIÓN ARTESANAL -->
+            <section class="craft-section reveal" id="elaboracion">
+                <span class="eyebrow">SAVOIR-FAIRE ARTISANAL</span>
+                <h2>El arte detrás de cada creación.</h2>
+                <p>Descubre el cuidado y la dedicación que acompañan cada etapa de nuestras creaciones.</p>
+                <div class="craft-timeline">
+                    <details class="craft-step">
+                        <summary><span class="craft-number">01</span><span>Selección de ingredientes</span></summary>
+                        <p>Seleccionamos cuidadosamente los ingredientes que dan vida a nuestras recetas.</p>
+                    </details>
+                    <details class="craft-step">
+                        <summary><span class="craft-number">02</span><span>Preparación artesanal</span></summary>
+                        <p>Trabajamos cada mezcla respetando sus texturas, proporciones y tiempos de reposo.</p>
+                    </details>
+                    <details class="craft-step">
+                        <summary><span class="craft-number">03</span><span>Horneado</span></summary>
+                        <p>Cuidamos la temperatura y los tiempos para conseguir el resultado deseado.</p>
+                    </details>
+                    <details class="craft-step">
+                        <summary><span class="craft-number">04</span><span>Decoración</span></summary>
+                        <p>Añadimos los detalles que hacen especial a cada creación.</p>
+                    </details>
+                    <details class="craft-step">
+                        <summary><span class="craft-number">05</span><span>Presentación</span></summary>
+                        <p>Preparamos cada pedido para convertirlo en una experiencia memorable.</p>
+                    </details>
+                </div>
+            </section>
+
+
+        <!-- GUÍA DE CONSERVACIÓN -->
+            <section class="care-section reveal" id="conservacion">
+                <span class="eyebrow">GUÍA DE CONSERVACIÓN</span>
+                <h2>Disfruta cada bocado.</h2>
+                <label for="care-filter">Selecciona una categoría</label>
+                <select id="care-filter">
+                    <option value="all">Todas las categorías</option>
+                    <option value="0">Pasteles</option>
+                    <option value="1">Cupcakes</option>
+                    <option value="2">Éclairs</option>
+                    <option value="3">Boulangerie</option>
+                </select>
+                <div class="care-grid">
+                    <article class="care-card" data-care="0"><span class="eyebrow">01 /</span><h3>Pasteles</h3><details><summary>Cómo conservar</summary><p>Mantén refrigerados los pasteles con crema o fruta.</p></details></article>
+                    <article class="care-card" data-care="1"><span class="eyebrow">02 /</span><h3>Cupcakes</h3><details><summary>Cómo conservar</summary><p>Refrigera los que tengan cobertura perecedera.</p></details></article>
+                    <article class="care-card" data-care="2"><span class="eyebrow">03 /</span><h3>Éclairs</h3><details><summary>Cómo conservar</summary><p>Conserva refrigerados los éclairs rellenos de crema.</p></details></article>
+                    <article class="care-card" data-care="3"><span class="eyebrow">04 /</span><h3>Boulangerie</h3><details><summary>Cómo conservar</summary><p>Guarda el pan sin relleno perecedero en un lugar seco.</p></details></article>
+                </div>
+                <p class="editor-note">Sigue siempre las indicaciones del envase. Consulta la duración específica de cada producto.</p>
+            </section>
+
+        <!-- MARIDAJES DE POSTRES Y BEBIDAS -->
+            <section class="pairing-section reveal" id="maridajes">
+                <span class="eyebrow">L'ART DE LA DÉGUSTATION</span>
+                <h2>Sabores que se encuentran.</h2>
+                <p>Descubre nuestras sugerencias de bebidas para acompañar cada creación.</p>
+                <label for="pairing-filter">Elige tu bebida favorita</label>
+                <select id="pairing-filter">
+                    <option value="all">Todas las combinaciones</option>
+                    <option value="cafe">Café</option>
+                    <option value="te">Té e infusiones</option>
+                    <option value="leche">Leche y bebidas vegetales</option>
+                </select>
+                <p id="pairing-count" role="status"></p>
+                <div class="pairing-grid">
+                    <article class="pairing-card" data-pairing="cafe">
+                        <span class="eyebrow">01 / DÉGUSTATION</span>
+                        <h3>Éclair de chocolate</h3>
+                        <strong>Espresso o café descafeinado</strong>
+                        <p>El carácter tostado del café complementa el cacao.</p>
+                    </article>
+                    <article class="pairing-card" data-pairing="te">
+                        <span class="eyebrow">02 / DÉGUSTATION</span>
+                        <h3>Tarta de limón</h3>
+                        <strong>Té Earl Grey</strong>
+                        <p>Las notas cítricas de la bergamota acompañan la acidez del limón.</p>
+                    </article>
+                    <article class="pairing-card" data-pairing="leche">
+                        <span class="eyebrow">03 / DÉGUSTATION</span>
+                        <h3>Cupcake de vainilla</h3>
+                        <strong>Leche o bebida de avena</strong>
+                        <p>Una bebida suave acompaña la delicadeza de la vainilla.</p>
+                    </article>
+                    <article class="pairing-card" data-pairing="te">
+                        <span class="eyebrow">04 / DÉGUSTATION</span>
+                        <h3>Cheesecake de frambuesa</h3>
+                        <strong>Infusión de frutos rojos</strong>
+                        <p>Las notas frutales realzan el sabor de la frambuesa.</p>
+                    </article>
+                    <article class="pairing-card" data-pairing="cafe">
+                        <span class="eyebrow">05 / DÉGUSTATION</span>
+                        <h3>Croissant de almendras</h3>
+                        <strong>Café con leche o descafeinado</strong>
+                        <p>Las notas tostadas armonizan con las almendras.</p>
+                    </article>
+                    <article class="pairing-card" data-pairing="leche">
+                        <span class="eyebrow">06 / DÉGUSTATION</span>
+                        <h3>Pastel de chocolate</h3>
+                        <strong>Leche fría</strong>
+                        <p>Su suavidad equilibra la intensidad del chocolate.</p>
+                    </article>
+                </div>
+            </section>
+
+        <!-- 05. FUNDADORES -->
+            <section class="story reveal" id="fundadores">
+                <div aria-hidden="true" class="story-mark">
+                    <span>SC</span>
+                    <small>MAISON • 2023</small>
+                </div>
+                <div>
+                    <span class="eyebrow">LAS PERSONAS DETRÁS DE LA MAISON</span>
+                    <h2>Una pasión que se comparte.</h2>
+                    <p>Un espacio dedicado a quienes dieron vida a Sucré Cherry y a su pasión por la repostería artesanal.</p>
+                    <!-- Perfiles pendientes de completar -->
+                    <div class="founder-grid">
+                        <article>
+                            <span class="eyebrow">01 / FUNDACIÓN</span>
+                            <h3>Fundador/a</h3>
+                            <p>Nombre y biografía por completar.</p>
+                        </article>
+                        <article>
+                            <span class="eyebrow">02 / FUNDACIÓN</span>
+                            <h3>Cofundador/a</h3>
+                            <p>Nombre y biografía por completar.</p>
+                        </article>
+                    </div>
+                    <small class="editor-note">Perfiles ilustrativos, pendientes de confirmar.</small>
+                </div>
+            </section>
+    
+        <!-- 06. RESEÑAS DE EJEMPLO -->
+            <section class="reviews reveal" id="resenas">
+                <span class="eyebrow">MOMENTOS PARA RECORDAR</span>
+                <h2>Palabras que endulzan.</h2>
+                <p class="editor-note">Reseñas de ejemplo para mostrar el diseño; no corresponden a clientes reales.</p>
+                <div class="review-grid">
+                    <article>
+                        <div aria-label="5 de 5 estrellas" class="stars">★★★★★</div>
+                        <blockquote>“El equilibrio entre la crema y las capas crujientes hizo que cada bocado fuera especial.”</blockquote>
+                        <small>Cliente de ejemplo · Pasteles</small>
+                    </article>
+                    <article>
+                        <div aria-label="5 de 5 estrellas" class="stars">★★★★★</div>
+                        <blockquote>“Una presentación preciosa, ideal para compartir en una celebración.”</blockquote>
+                        <small>Cliente de ejemplo · Cupcakes</small>
+                    </article>
+                    <article>
+                        <div aria-label="5 de 5 estrellas" class="stars">★★★★★</div>
+                        <blockquote>“Un pequeño capricho para acompañar una tarde de café.”</blockquote>
+                        <small>Cliente de ejemplo · Éclairs</small>
+                    </article>
+                </div>
+                <a class="login-button" href="contacto.html">Comparte tu experiencia ↗</a>
+            </section>
+        </main>
+    
+    <!-- PIE DE PÁGINA -->
+        <footer>
+            <!-- Marca y enlaces de navegación -->
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html">
+                        <img alt="Sucré Cherry" src="img/logo.png" width="190">
+                    </a>
+                    <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+                </div>
+                <div>
+                    <h3>Colecciones</h3>
+                    <a href="pasteles.html">Pasteles</a>
+                    <a href="cupcakes.html">Cupcakes</a>
+                    <a href="eclairs.html">Éclairs</a>
+                    <a href="boulangerie.html">Boulangerie</a>
+                    <a href="sorpresas.html">Cajas sorpresa</a>
+                </div>
+                <div>
+                    <h3>La maison</h3>
+                    <a href="index.html#elaboracion">Nuestro proceso</a>
+                    <a href="index.html#fundadores">Fundadores</a>
+                    <a href="index.html#resenas">Reseñas</a>
+                    <a href="contacto.html">Contacto y pedidos</a>
+                </div>
+                <div>
+                    <h3>Tu cuenta</h3>
+                    <a href="iniciar-sesion.html">Iniciar sesión</a>
+                    <a href="registrarse.html">Registrarse</a>
+                    <a href="recuperacion.html">Recuperar contraseña</a>
+                </div>
+            </div>
+            <!-- Derechos de autor y regreso al inicio -->
+            <div class="footer-bottom">
+                <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+                <a href="#top">Volver arriba ↑</a>
+            </div>
+        </footer>
+    </body>
+</html>

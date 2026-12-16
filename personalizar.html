@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Diseña tu pastel personalizado de Sucré Cherry.">
+    <title>Personaliza tu pastel | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top" class="builder-page">
+    <!-- Encabezado compartido: carrito y cuenta conservan sus funciones. -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="builder-main" id="cake-builder">
+        <section class="builder-intro reveal">
+            <a class="crumb" href="pasteles.html">← Volver a pasteles</a>
+            <h1>Personaliza <em>tu pastel.</em></h1>
+            <p>Elige los sabores, el tamaño y los detalles de una creación hecha para tu ocasión.</p>
+        </section>
+
+        <div class="builder-layout">
+            <!-- Los campos se construyen desde las opciones de script.js. -->
+            <form id="cake-builder-form" action="contacto.html" method="get" class="builder-form reveal">
+                <input type="hidden" name="personalizado" value="1">
+                <div id="builder-fields"></div>
+                <noscript><p>Activa JavaScript para personalizar tu pastel.</p></noscript>
+                <button type="reset" class="login-button" id="builder-reset">Restablecer selección</button>
+            </form>
+
+            <!-- Resumen: el precio es ilustrativo, no un presupuesto real. -->
+            <aside class="builder-summary reveal" aria-labelledby="builder-summary-title">
+                <h2 id="builder-summary-title">Tu creación</h2>
+                <dl id="builder-summary"></dl>
+                <div class="builder-total">
+                    <span>Precio estimado</span>
+                    <output id="builder-total" aria-live="polite" aria-atomic="true">$0</output>
+                </div>
+                <p class="builder-note">Estimación de demostración, sin cobro ni pedido real. Los ingredientes y alérgenos se deben confirmar.</p>
+                <button form="cake-builder-form" type="submit" class="button" id="builder-submit" disabled>Consultar mi pastel ↗</button>
+                <p class="builder-note" id="builder-status" role="status"></p>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="temporada.html">De temporada</a>
+                <a href="personalizar.html" aria-current="page">Personaliza tu pastel</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+                <a href="preguntas.html">Preguntas frecuentes</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="perfil.html">Mi perfil</a>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

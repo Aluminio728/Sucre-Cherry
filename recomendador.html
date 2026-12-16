@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Recomendaciones de creaciones de Sucré Cherry.">
+    <title>Recomendaciones | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top" class="recommend-page">
+    <!-- Encabezado compartido: carrito y cuenta conservan sus funciones. -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="recommend-main" id="recomendador">
+        <section class="catalog-hero">
+            <a class="crumb" href="index.html#coleccion">Inicio /</a>
+            <span class="eyebrow">À VOTRE GOÛT</span>
+            <h1>Encuentra tu próximo favorito<em>Una elección a tu gusto</em></h1>
+            <p>Elige los sabores que te gustan y descubre creaciones de nuestro catálogo.</p>
+            <span class="ornament" aria-hidden="true">✦</span>
+        </section>
+
+        <!-- Las preferencias se utilizan solo en esta página. -->
+        <form class="recommend-form" id="recommend-form">
+            <fieldset>
+                <legend>¿Qué sabores te apetecen?</legend>
+                <p>Elige uno o varios. Si no eliges ninguno, te mostraremos una selección variada.</p>
+                <div class="recommend-flavors">
+                    <label><input type="checkbox" name="sabor" value="chocolate"><span>Chocolate</span></label>
+                    <label><input type="checkbox" name="sabor" value="frutas"><span>Frutas</span></label>
+                    <label><input type="checkbox" name="sabor" value="vainilla"><span>Vainilla</span></label>
+                    <label><input type="checkbox" name="sabor" value="cafe"><span>Café</span></label>
+                    <label><input type="checkbox" name="sabor" value="citricos"><span>Cítricos</span></label>
+                    <label><input type="checkbox" name="sabor" value="frutos-secos"><span>Frutos secos</span></label>
+                    <label><input type="checkbox" name="sabor" value="caramelo"><span>Caramelo</span></label>
+                </div>
+            </fieldset>
+            <div class="recommend-type">
+                <label for="recommend-category">¿Qué tipo de producto prefieres?</label>
+                <select id="recommend-category" class="preferences-theme" name="categoria">
+                    <option value="todas">Todas las colecciones</option>
+                    <option value="pasteles">Pasteles</option>
+                    <option value="cupcakes">Cupcakes</option>
+                    <option value="eclairs">Éclairs</option>
+                    <option value="boulangerie">Boulangerie</option>
+                    <option value="temporada">De temporada</option>
+                    <option value="ediciones">Ediciones especiales</option>
+                    <option value="sorpresas">Cajas sorpresa</option>
+                </select>
+            </div>
+            <div class="recommend-actions">
+                <button class="button" type="submit" disabled>Encontrar recomendaciones ↗</button>
+                <button class="login-button" type="reset">Limpiar selección</button>
+            </div>
+            <p class="recommend-load" role="status">Cargando catálogo…</p>
+        </form>
+
+        <section id="recommend-results" class="recommend-results" hidden aria-labelledby="recommend-title">
+            <h2 id="recommend-title">Creaciones para ti</h2>
+            <p id="recommend-count" role="status"></p>
+            <div class="recommend-grid"></div>
+            <button class="login-button recommend-more" type="button" hidden>Ver más recomendaciones</button>
+            <p class="recommend-note">Las coincidencias se basan en los nombres y descripciones. Consulta los ingredientes y alérgenos en la ficha del producto. Disponibilidad y precios de demostración.</p>
+        </section>
+        <noscript><p>Activa JavaScript para utilizar el recomendador.</p></noscript>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="temporada.html">De temporada</a>
+                <a href="comparador.html">Comparador</a>
+                <a href="personalizar.html">Personaliza tu pastel</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="galeria.html">Galería</a>
+                <a href="recomendador.html" aria-current="page">Recomendaciones</a>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+                <a href="preguntas.html">Preguntas frecuentes</a>
+                <a href="reservas.html">Reservar mesa</a>
+                <a href="regalos.html">Tarjetas de regalo</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="perfil.html">Mi perfil</a>
+                <a href="club.html">Club Sucré</a>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

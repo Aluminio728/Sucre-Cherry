@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Organiza tus próximas ocasiones con Sucré Cherry.">
+    <title>Listas de deseos | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top" class="wish-page">
+    <!-- Encabezado compartido: carrito y cuenta conservan sus funciones. -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Listas personales: almacenamiento local, independiente de favoritos. -->
+        <section class="catalog-hero">
+            <a class="crumb" href="index.html">Inicio /</a>
+            <h1>Listas de deseos<em>Una selección para cada ocasión</em></h1>
+            <p>Organiza tus creaciones favoritas para cumpleaños, regalos y celebraciones.</p>
+            <span class="ornament" aria-hidden="true">✦</span>
+        </section>
+
+        <section class="wish-layout" id="wish-lists">
+            <!-- Crear y elegir una lista -->
+            <aside class="wish-card" aria-labelledby="wish-heading">
+                <h2 id="wish-heading">Mis listas</h2>
+                <form id="wish-create" class="wish-form">
+                    <label for="wish-name">Nombre de la nueva lista</label>
+                    <input id="wish-name" maxlength="40" required placeholder="Ej. Cumpleaños" autocomplete="off">
+                    <button type="submit" class="button">Crear lista</button>
+                </form>
+                <div id="wish-tabs" class="wish-tabs"></div>
+                <p class="form-note">Tus listas se guardan solo en este navegador.</p>
+            </aside>
+
+            <!-- Contenido de la lista seleccionada -->
+            <div class="wish-card">
+                <p id="wish-status" role="status" aria-live="polite"></p>
+                <div id="wish-empty">
+                    <h2>Tu próxima ocasión</h2>
+                    <p>Crea una lista para empezar a guardar tus productos.</p>
+                </div>
+                <div id="wish-content" hidden>
+                    <div class="wish-title">
+                        <h2 id="wish-active-name" data-list-custom></h2>
+                        <span><span id="wish-count">0</span> · Productos guardados</span>
+                    </div>
+                    <form id="wish-add" class="wish-form">
+                        <label for="wish-product">Añadir producto</label>
+                        <div class="wish-inline">
+                            <select id="wish-product" required></select>
+                            <button class="button" type="submit">Añadir</button>
+                        </div>
+                    </form>
+                    <button class="login-button" id="wish-import" type="button">Copiar favoritos a esta lista</button>
+                    <p id="wish-products-empty">Esta lista todavía está vacía.</p>
+                    <ul id="wish-products" class="wish-products"></ul>
+
+                    <!-- Cambiar nombre o eliminar únicamente esta lista -->
+                    <details class="wish-manage">
+                        <summary>Administrar lista</summary>
+                        <form id="wish-rename" class="wish-form">
+                            <label for="wish-new-name">Cambiar nombre</label>
+                            <div class="wish-inline">
+                                <input id="wish-new-name" maxlength="40" required autocomplete="off">
+                                <button class="login-button" type="submit">Guardar nombre</button>
+                            </div>
+                        </form>
+                        <button type="button" class="login-button" id="wish-delete">Eliminar lista</button>
+                        <div id="wish-confirm" hidden>
+                            <p>¿Eliminar esta lista? Tus favoritos no se borrarán.</p>
+                            <button type="button" class="button" id="wish-delete-yes">Sí, eliminar</button>
+                            <button type="button" class="login-button" id="wish-delete-no">Cancelar</button>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <noscript><p>Activa JavaScript para utilizar tus listas.</p></noscript>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="temporada.html">De temporada</a>
+                <a href="comparador.html">Comparador</a>
+                <a href="personalizar.html">Personaliza tu pastel</a>
+                <a href="complementos.html">Complementos</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="galeria.html">Galería</a>
+                <a href="recomendador.html">Recomendaciones</a>
+                <a href="bandejas.html">Bandejas personalizadas</a>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+                <a href="preguntas.html">Preguntas frecuentes</a>
+                <a href="reservas.html">Reservar mesa</a>
+                <a href="regalos.html">Tarjetas de regalo</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="perfil.html">Mi perfil</a>
+                <a href="listas.html" aria-current="page">Listas de deseos</a>
+                <a href="club.html">Club Sucré</a>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

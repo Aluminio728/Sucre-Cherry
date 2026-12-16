@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Página no encontrada | Sucré Cherry</title>
+
+    <!-- Si publicas en GitHub Pages en una subcarpeta, puedes fijar
+         la URL base de tu sitio aquí, antes del enlace al CSS. -->
+    <!-- <base href="/NOMBRE-DEL-REPOSITORIO/"> -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="error-page">
+    <!-- Logo: se conserva la imagen original del proyecto. -->
+    <header class="error-header">
+        <a href="index.html">
+            <img src="img/logo.png" alt="Sucré Cherry — Inicio">
+        </a>
+    </header>
+
+    <!-- Mensaje de error y enlaces para regresar al sitio. -->
+    <main class="error-main">
+        <section class="error-card" aria-labelledby="error-title">
+            <span class="error-code" aria-label="Error 404">404</span>
+            <div class="error-divider" aria-hidden="true"><span>✦</span></div>
+            <h1 id="error-title">Nos perdimos <em>en el Atlántico.</em></h1>
+
+            <p>La página que buscas no existe o ha cambiado de dirección. Pero aún estás a tiempo de encontrar algo dulce.</p>
+
+            <div class="error-actions">
+                <a class="button" href="index.html">Volver al inicio</a>
+                <a class="login-button" href="index.html#coleccion">Explorar colección ↗</a>
+            </div>
+            <p class="error-help">¿Necesitas ayuda? <a href="contacto.html">Contáctanos</a>.</p>
+        </section>
+    </main>
+
+    <footer class="error-footer">
+        <small>© 2023 Sucré Cherry</small>
+    </footer>
+</body>
+</html>

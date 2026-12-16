@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Revisa tu pedido de demostración en Sucré Cherry.">
+    <title>Tu pedido | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top">
+    <!-- Encabezado compartido con todas las colecciones -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="checkout-page" id="checkout">
+        <!-- Resumen: el JavaScript lee el carrito guardado -->
+        <section class="checkout-intro">
+            <a class="crumb" href="index.html#coleccion">← Volver a las colecciones</a>
+            <h1 id="checkout-title" tabindex="-1">Tu selección</h1>
+            <p>Un último vistazo antes de confirmar tu pedido.</p>
+        </section>
+
+        <div class="checkout-grid" id="checkout-content" hidden>
+            <section class="checkout-card" aria-labelledby="checkout-products-title">
+                <div class="checkout-card-heading">
+                    <h2 id="checkout-products-title">Tus creaciones</h2>
+                    <button class="login-button" id="checkout-edit" type="button">Editar carrito</button>
+                </div>
+                <ul id="checkout-items" class="checkout-items"></ul>
+            </section>
+
+            <!-- No solicita datos de contacto ni de pago -->
+            <section class="checkout-card checkout-summary" aria-labelledby="checkout-summary-title">
+                <h2 id="checkout-summary-title">Resumen</h2>
+                <div class="checkout-detail"><span>Productos</span><span id="checkout-count">0 unidades</span></div>
+                <div class="checkout-detail checkout-total"><span>Total</span><strong id="checkout-total">$0</strong></div>
+                <p class="checkout-note">Pedido de demostración: no se realizará ningún cobro ni envío.</p>
+                <button class="button" type="button" id="checkout-confirm">Confirmar pedido de prueba</button>
+                <p class="status" id="checkout-status" role="status"></p>
+                <a class="checkout-back" href="index.html#coleccion">Seguir explorando ↗</a>
+            </section>
+        </div>
+
+        <!-- Estado cuando no hay productos -->
+        <section class="checkout-card checkout-state" id="checkout-empty" hidden>
+            <span class="ornament" aria-hidden="true">✦</span>
+            <h2>Tu carrito está vacío.</h2>
+            <p>Descubre nuestras colecciones y elige algo delicioso.</p>
+            <a class="button" href="index.html#coleccion">Explorar colección</a>
+        </section>
+
+        <!-- Confirmación: vacía el carrito sin realizar una compra real -->
+        <section class="checkout-card checkout-state" id="checkout-success" tabindex="-1" hidden>
+            <span class="checkout-success-icon" aria-hidden="true">✓</span>
+            <h2>¡Pedido de prueba confirmado!</h2>
+            <p id="checkout-success-total"></p>
+            <p>No se ha efectuado ningún pago ni se ha enviado un pedido real.</p>
+            <a class="button" href="index.html">Volver al inicio</a>
+        </section>
+        <noscript><p>Activa JavaScript para consultar tu carrito de demostración.</p></noscript>
+    </main>
+
+    <!-- Pie de página compartido -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

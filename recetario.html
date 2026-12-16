@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Recetario de repostería de Sucré Cherry, organizado por dificultad.">
+    <title>Recetario Sucré | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top" class="recipes-page">
+    <!-- Encabezado compartido: carrito y cuenta conservan sus funciones. -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Presentación y filtros del recetario -->
+        <section class="catalog-hero recipe-hero">
+            <a class="crumb" href="index.html">Inicio /</a>
+            <h1>Recetario Sucré<em>De nuestra maison a tu cocina</em></h1>
+            <p>Tres ideas para descubrir la repostería francesa, desde los primeros pasos hasta las técnicas más elaboradas.</p>
+            <span class="ornament" aria-hidden="true">✦</span>
+        </section>
+        <section class="recipe-section" aria-label="Recetas de Sucré Cherry">
+            <div class="recipe-filters" role="group" aria-label="Filtrar por dificultad" hidden>
+                <button type="button" class="login-button" aria-pressed="true" data-recipe-filter="todas">Todas las recetas</button>
+                <button type="button" class="login-button" aria-pressed="false" data-recipe-filter="facil">Fácil</button>
+                <button type="button" class="login-button" aria-pressed="false" data-recipe-filter="intermedio">Intermedio</button>
+                <button type="button" class="login-button" aria-pressed="false" data-recipe-filter="avanzado">Avanzado</button>
+            </div>
+            <p class="recipe-status" role="status" id="recipe-status" aria-live="polite"></p>
+            <div class="recipe-grid" id="recipe-grid">
+            <!-- Receta de sables -->
+            <article class="recipe-card" id="receta-sables" data-recipe-level="facil">
+                <figure class="recipe-photo">
+                    <img src="img/receta-sables.png" alt="Galletas sablés doradas" loading="lazy" decoding="async" width="720" height="480" onerror="this.hidden=true">
+                </figure>
+                <div class="recipe-copy">
+                    <span class="recipe-level">Fácil</span>
+                    <h2>Sablés de mantequilla</h2>
+                    <p>Galletas delicadas, con una textura quebradiza y un suave aroma a vainilla.</p>
+                    <div class="recipe-meta">
+                        <span>45 min aprox.</span>
+                        <span>12 galletas</span>
+                    </div>
+                    <details class="recipe-detail">
+                        <summary class="login-button"><span class="recipe-open">Ver receta</span><span class="recipe-close">Cerrar receta</span><span aria-hidden="true">↗</span></summary>
+                        <div class="recipe-body">
+                            <h3>Ingredientes</h3>
+                            <ul class="recipe-ingredients">
+                            <li>150 g de harina</li>
+                            <li>100 g de mantequilla blanda</li>
+                            <li>50 g de azúcar</li>
+                            <li>½ cucharadita de vainilla</li>
+                            <li>1 pizca de sal</li>
+                            </ul>
+                            <h3>Preparación</h3>
+                            <ol class="recipe-steps">
+                            <li>Mezcla la mantequilla, el azúcar, la vainilla y la sal.</li>
+                            <li>Incorpora la harina hasta formar una masa. No la amases en exceso.</li>
+                            <li>Extiende la masa entre dos hojas de papel de horno hasta obtener unos 6 mm de grosor. Refrigera durante 20 minutos.</li>
+                            <li>Corta las galletas y hornéalas a 170 °C durante 12–15 minutos, hasta que los bordes estén ligeramente dorados. Deja enfriar.</li>
+                            </ol>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <!-- Receta de cupcakes -->
+            <article class="recipe-card" id="receta-cupcakes" data-recipe-level="intermedio">
+                <figure class="recipe-photo">
+                    <img src="img/receta-cupcakes.png" alt="Cupcakes de vainilla con frambuesas" loading="lazy" decoding="async" width="720" height="480" onerror="this.hidden=true">
+                </figure>
+                <div class="recipe-copy">
+                    <span class="recipe-level">Intermedio</span>
+                    <h2>Cupcakes de vainilla y frambuesa</h2>
+                    <p>Una base esponjosa con un centro frutal y un acabado de crema.</p>
+                    <div class="recipe-meta">
+                        <span>60 min aprox.</span>
+                        <span>6 cupcakes</span>
+                    </div>
+                    <details class="recipe-detail">
+                        <summary class="login-button"><span class="recipe-open">Ver receta</span><span class="recipe-close">Cerrar receta</span><span aria-hidden="true">↗</span></summary>
+                        <div class="recipe-body">
+                            <h3>Ingredientes</h3>
+                            <ul class="recipe-ingredients">
+                            <li>120 g de harina</li>
+                            <li>100 g de azúcar</li>
+                            <li>60 g de mantequilla blanda</li>
+                            <li>1 huevo</li>
+                            <li>80 ml de leche</li>
+                            <li>5 g de polvo de hornear</li>
+                            <li>1 cucharadita de vainilla</li>
+                            <li>3 cucharadas de mermelada de frambuesa</li>
+                            <li>150 ml de crema para batir fría</li>
+                            <li>15 g de azúcar flor</li>
+                            <li>6 frambuesas</li>
+                            </ul>
+                            <h3>Preparación</h3>
+                            <ol class="recipe-steps">
+                            <li>Bate la mantequilla y el azúcar hasta obtener una mezcla cremosa. Añade el huevo y la vainilla.</li>
+                            <li>Incorpora la harina con el polvo de hornear, alternando con la leche. Mezcla solo hasta que la masa sea uniforme.</li>
+                            <li>Reparte la masa en seis moldes con cápsulas de papel. Hornea a 180 °C durante 18–22 minutos o hasta que un palillo salga limpio. Deja enfriar por completo.</li>
+                            <li>Retira un poco del centro de cada cupcake y rellena con mermelada. Bate la crema fría con el azúcar flor hasta que mantenga su forma. Decora con la crema y las frambuesas. Conserva refrigerados.</li>
+                            </ol>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <!-- Receta de eclairs -->
+            <article class="recipe-card" id="receta-eclairs" data-recipe-level="avanzado">
+                <figure class="recipe-photo">
+                    <img src="img/receta-eclairs.png" alt="Éclairs con cobertura de chocolate" loading="lazy" decoding="async" width="720" height="480" onerror="this.hidden=true">
+                </figure>
+                <div class="recipe-copy">
+                    <span class="recipe-level">Avanzado</span>
+                    <h2>Éclairs de chocolate</h2>
+                    <p>Masa choux, relleno de crema y una cobertura de chocolate brillante.</p>
+                    <div class="recipe-meta">
+                        <span>90 min aprox.</span>
+                        <span>8 éclairs</span>
+                    </div>
+                    <details class="recipe-detail">
+                        <summary class="login-button"><span class="recipe-open">Ver receta</span><span class="recipe-close">Cerrar receta</span><span aria-hidden="true">↗</span></summary>
+                        <div class="recipe-body">
+                            <h3>Ingredientes</h3>
+                            <ul class="recipe-ingredients">
+                            <li>125 ml de agua</li>
+                            <li>60 g de mantequilla</li>
+                            <li>75 g de harina</li>
+                            <li>2 huevos medianos, batidos</li>
+                            <li>1 pizca de sal</li>
+                            <li>200 ml de crema para batir fría</li>
+                            <li>20 g de azúcar flor</li>
+                            <li>80 g de chocolate semiamargo</li>
+                            <li>50 ml de crema para la cobertura</li>
+                            </ul>
+                            <h3>Preparación</h3>
+                            <ol class="recipe-steps">
+                            <li>En una olla, calienta el agua con la mantequilla y la sal hasta que hierva. Añade toda la harina de una vez y remueve a fuego bajo hasta que se forme una bola que se separe de la olla.</li>
+                            <li>Retira del fuego y deja entibiar unos minutos. Añade el huevo batido poco a poco, mezclando hasta que la masa quede lisa y pueda mantener su forma. Puede que no necesites todo el huevo.</li>
+                            <li>Con una manga pastelera, forma ocho piezas alargadas sobre una bandeja con papel de horno. Hornea a 200 °C durante 15 minutos y luego a 180 °C durante 15–20 minutos más, hasta que estén doradas y firmes. No abras el horno durante el crecimiento de la masa. Deja enfriar.</li>
+                            <li>Para el relleno, bate la crema fría con el azúcar flor y rellena los éclairs fríos.</li>
+                            <li>Calienta los 50 ml de crema de la cobertura y viértelos sobre el chocolate troceado. Remueve hasta obtener una mezcla lisa. Cubre los éclairs y refrigera hasta servir.</li>
+                            </ol>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            </div>
+            <p class="recipe-note">Recetas orientativas. Los tiempos pueden variar según el horno.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="temporada.html">De temporada</a>
+                <a href="comparador.html">Comparador</a>
+                <a href="personalizar.html">Personaliza tu pastel</a>
+                <a href="complementos.html">Complementos</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="revista.html">Revista Sucré</a>
+                <a href="recetario.html" aria-current="page">Recetario Sucré</a>
+                <a href="galeria.html">Galería</a>
+                <a href="recomendador.html">Recomendaciones</a>
+                <a href="bandejas.html">Bandejas personalizadas</a>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+                <a href="preguntas.html">Preguntas frecuentes</a>
+                <a href="reservas.html">Reservar mesa</a>
+                <a href="regalos.html">Tarjetas de regalo</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="perfil.html">Mi perfil</a>
+                <a href="listas.html">Listas de deseos</a>
+                <a href="club.html">Club Sucré</a>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

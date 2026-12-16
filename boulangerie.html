@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Panadería francesa de Sucré Cherry.">
+    <title>Boulangerie | Sucré Cherry</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top" class="bakery-page">
+    <!-- Encabezado: el carrito se genera desde script.js -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html" aria-current="page">Boulangerie</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Portada del catálogo -->
+        <section class="catalog-hero">
+            <a class="crumb" href="index.html">Inicio /</a>
+            <span class="eyebrow">LA BOULANGERIE</span>
+            <h1>Boulangerie <em>El encanto de lo recién horneado</em></h1>
+            <p>Delicadas capas, aromas de mantequilla y pequeños placeres artesanales. Elige tus bandejas para compartir.</p>
+            <span class="ornament">✦</span>
+        </section>
+        <!-- Catálogo: cada precio corresponde a una bandeja completa. -->
+        <section class="product-grid" aria-label="Productos de panadería">
+        <!-- Producto 1: Croissant clásico -->
+        <article class="product reveal" data-unidades-bandeja="5">
+            <div class="product-visual">
+                <img src="img/croissant.jpe" alt="Croissant clásico" onerror="this.onerror=null;this.src='panaderia-provisional.svg';">
+            </div>
+            <div class="product-info">
+                <span class="eyebrow">CRÉATION 01</span>
+                <h3>Croissant clásico</h3>
+                <p>Capas doradas de mantequilla y masa ligera.</p>
+                <p class="price">$7.450</p>
+                <small class="editor-note">Por bandeja de 5 · $1.490 c/u</small>
+                <div class="bakery-quantity" role="group" aria-label="Bandejas de Croissant clásico">
+                    <span>Bandejas<br><small class="bakery-units">5 unidades</small></span>
+                    <div class="bakery-stepper">
+                        <button type="button" data-step="-1" aria-label="Quitar una bandeja">−</button>
+                        <output class="bakery-count" aria-live="polite">1</output>
+                        <button type="button" data-step="1" aria-label="Añadir una bandeja">+</button>
+                    </div>
+                </div>
+                <a class="login-button" href="contacto.html?producto=boulangerie-1">Consultar disponibilidad ↗</a>
+            </div>
+        </article>
+        <!-- Producto 2: Croissant de sales -->
+        <article class="product reveal" data-unidades-bandeja="5">
+            <div class="product-visual">
+                <img src="img/croissant-sales.png" alt="Croissant de almendras">
+            </div>
+            <div class="product-info">
+                <span class="eyebrow">CRÉATION 02</span>
+                <h3>Croissants Salés</h3>
+                <p>Delicados croissants de mantequilla, dorados y crujientes por fuera.</p>
+                <p class="price">$11.450</p>
+                <small class="editor-note">Por bandeja de 5 · $2.290 c/u</small>
+                <div class="bakery-quantity" role="group" aria-label="Bandejas de Croissant de almendras">
+                    <span>Bandejas<br><small class="bakery-units">5 unidades</small></span>
+                    <div class="bakery-stepper">
+                        <button type="button" data-step="-1" aria-label="Quitar una bandeja">−</button>
+                        <output class="bakery-count" aria-live="polite">1</output>
+                        <button type="button" data-step="1" aria-label="Añadir una bandeja">+</button>
+                    </div>
+                </div>
+                <a class="login-button" href="contacto.html?producto=boulangerie-2">Consultar disponibilidad ↗</a>
+            </div>
+        </article>
+        <!-- Producto 3: Pain au chocolat -->
+        <article class="product reveal" data-unidades-bandeja="6">
+            <div class="product-visual">
+                <img src="img/pain-ou.png" alt="Pain au chocolat">
+            </div>
+            <div class="product-info">
+                <span class="eyebrow">CRÉATION 03</span>
+                <h3>Pain au chocolat</h3>
+                <p>Masa laminada con un corazón de chocolate.</p>
+                <p class="price">$11.940</p>
+                <small class="editor-note">Por bandeja de 6 · $1.990 c/u</small>
+                <div class="bakery-quantity" role="group" aria-label="Bandejas de Pain au chocolat">
+                    <span>Bandejas<br><small class="bakery-units">6 unidades</small></span>
+                    <div class="bakery-stepper">
+                        <button type="button" data-step="-1" aria-label="Quitar una bandeja">−</button>
+                        <output class="bakery-count" aria-live="polite">1</output>
+                        <button type="button" data-step="1" aria-label="Añadir una bandeja">+</button>
+                    </div>
+                </div>
+                <a class="login-button" href="contacto.html?producto=boulangerie-3">Consultar disponibilidad ↗</a>
+            </div>
+        </article>
+        <!-- Producto 4: Brioche -->
+        <article class="product reveal" data-unidades-bandeja="4">
+            <div class="product-visual">
+                <img src="img/brioche.png" alt="Brioche">
+            </div>
+            <div class="product-info">
+                <span class="eyebrow">CRÉATION 04</span>
+                <h3>Brioche</h3>
+                <p>Pan tierno y delicado, ligeramente dulce.</p>
+                <p class="price">$7.160</p>
+                <small class="editor-note">Por bandeja de 4 · $1.790 c/u</small>
+                <div class="bakery-quantity" role="group" aria-label="Bandejas de Brioche">
+                    <span>Bandejas<br><small class="bakery-units">4 unidades</small></span>
+                    <div class="bakery-stepper">
+                        <button type="button" data-step="-1" aria-label="Quitar una bandeja">−</button>
+                        <output class="bakery-count" aria-live="polite">1</output>
+                        <button type="button" data-step="1" aria-label="Añadir una bandeja">+</button>
+                    </div>
+                </div>
+                <a class="login-button" href="contacto.html?producto=boulangerie-4">Consultar disponibilidad ↗</a>
+            </div>
+        </article>
+        <!-- Producto 5: Madeleine -->
+        <article class="product reveal" data-unidades-bandeja="12">
+            <div class="product-visual">
+                <img src="img/madeleine.png" alt="Madeleine" onerror="this.onerror=null;this.src='panaderia-provisional.svg';">
+            </div>
+            <div class="product-info">
+                <span class="eyebrow">CRÉATION 05</span>
+                <h3>Madeleine</h3>
+                <p>Pequeño bizcocho francés de textura esponjosa.</p>
+                <p class="price">$11.880</p>
+                <small class="editor-note">Por bandeja de 12 · $990 c/u</small>
+                <div class="bakery-quantity" role="group" aria-label="Bandejas de Madeleine">
+                    <span>Bandejas<br><small class="bakery-units">12 unidades</small></span>
+                    <div class="bakery-stepper">
+                        <button type="button" data-step="-1" aria-label="Quitar una bandeja">−</button>
+                        <output class="bakery-count" aria-live="polite">1</output>
+                        <button type="button" data-step="1" aria-label="Añadir una bandeja">+</button>
+                    </div>
+                </div>
+                <a class="login-button" href="contacto.html?producto=boulangerie-5">Consultar disponibilidad ↗</a>
+            </div>
+        </article>
+        <!-- Producto 6: Pan artesanal -->
+        <article class="product reveal" data-unidades-bandeja="3">
+            <div class="product-visual">
+                <img src="img/pan.jpg" alt="Pan artesanal">
+            </div>
+            <div class="product-info">
+                <span class="eyebrow">CRÉATION 06</span>
+                <h3>Pan artesanal</h3>
+                <p>Corteza crujiente y miga suave.</p>
+                <p class="price">$10.470</p>
+                <small class="editor-note">Por bandeja de 3 · $3.490 c/u</small>
+                <div class="bakery-quantity" role="group" aria-label="Bandejas de Pan artesanal">
+                    <span>Bandejas<br><small class="bakery-units">3 unidades</small></span>
+                    <div class="bakery-stepper">
+                        <button type="button" data-step="-1" aria-label="Quitar una bandeja">−</button>
+                        <output class="bakery-count" aria-live="polite">1</output>
+                        <button type="button" data-step="1" aria-label="Añadir una bandeja">+</button>
+                    </div>
+                </div>
+                <a class="login-button" href="contacto.html?producto=boulangerie-6">Consultar disponibilidad ↗</a>
+            </div>
+        </article>
+        </section>
+        <section class="about reveal">
+            <h2>¿Una mesa para compartir?</h2>
+            <p>Consulta las opciones para tus celebraciones. Precios ilustrativos por bandeja.</p>
+            <a class="button" href="contacto.html">Contactar</a>
+        </section>
+    </main>
+    <!-- Pie de página -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+                <a href="recuperacion.html">Recuperar contraseña</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

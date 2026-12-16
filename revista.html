@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Revista editorial de Sucré Cherry, con artículos sobre repostería y panadería.">
+    <title>Revista Sucré | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top" class="magazine-page">
+    <!-- Encabezado compartido: carrito y cuenta conservan sus funciones. -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Portada de la revista -->
+        <section class="catalog-hero magazine-hero">
+            <a class="crumb" href="index.html">Inicio /</a>
+            <h1>Revista Sucré<em>Entre harina, mantequilla y creatividad</em></h1>
+            <p>Descubre el oficio detrás de las creaciones, sus técnicas y el placer de compartirlas.</p>
+            <span class="ornament" aria-hidden="true">✦</span>
+        </section>
+
+        <!-- Artículos: details permite abrir y cerrar sin JavaScript. -->
+        <section class="magazine-grid" aria-label="Artículos de la revista">
+            <!-- milhojas: imagen opcional, añade tu fotografía en img/. -->
+            <article class="magazine-article magazine-feature" id="revista-milhojas">
+                <figure class="magazine-picture">
+                    <img src="img/revista-milhojas.png" alt="Detalle de las capas de masa hojaldrada y crema" loading="eager" decoding="async" width="760" height="480" onerror="this.hidden=true">
+                </figure>
+                <div class="magazine-copy">
+                    <span class="eyebrow">Técnicas</span>
+                    <h2>El secreto de las capas del milhojas</h2>
+                    <p class="magazine-lead">Un contraste delicado entre hojaldre crujiente y crema suave. ¿Cómo se consigue?</p>
+                    <details class="magazine-details">
+                        <summary class="login-button"><span class="magazine-open">Leer artículo</span><span class="magazine-close">Cerrar artículo</span><span aria-hidden="true">↗</span></summary>
+                        <div class="magazine-body">
+                        <p>El hojaldre se distingue por sus capas de masa y mantequilla. Al hornearlo, el vapor ayuda a separar esas capas, creando una textura ligera y quebradiza. Trabajar la masa sin que la mantequilla se derrita facilita que se conserve la estructura.</p>
+                        <p>En un milhojas, el montaje cobra tanta importancia como la masa. La crema aporta suavidad y los frutos rojos pueden aportar un toque de acidez. Cuando se combinan, cada bocado permite apreciar las diferentes texturas.</p>
+                            <a href="pasteles.html" class="magazine-catalog-link">Descubrir pasteles ↗</a>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <!-- choux: imagen opcional, añade tu fotografía en img/. -->
+            <article class="magazine-article" id="revista-choux">
+                <figure class="magazine-picture">
+                    <img src="img/revista-choux.png" alt="Éclairs de masa choux con crema" loading="lazy" decoding="async" width="760" height="480" onerror="this.hidden=true">
+                </figure>
+                <div class="magazine-copy">
+                    <span class="eyebrow">Técnicas</span>
+                    <h2>La magia de la masa choux</h2>
+                    <p class="magazine-lead">Una masa que crece durante el horneado y deja espacio para deliciosos rellenos.</p>
+                    <details class="magazine-details">
+                        <summary class="login-button"><span class="magazine-open">Leer artículo</span><span class="magazine-close">Cerrar artículo</span><span aria-hidden="true">↗</span></summary>
+                        <div class="magazine-body">
+                        <p>La masa choux se prepara cocinando primero una mezcla de líquido, mantequilla y harina. Después se incorporan los huevos. Su humedad genera vapor durante el horneado, lo que ayuda a inflar la masa.</p>
+                        <p>El éclair aprovecha ese interior hueco para albergar cremas de chocolate, vainilla o café. Su acabado puede ser brillante o llevar frutos secos: una misma técnica permite crear muchas versiones.</p>
+                            <a href="eclairs.html" class="magazine-catalog-link">Descubrir éclairs ↗</a>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <!-- croissant: imagen opcional, añade tu fotografía en img/. -->
+            <article class="magazine-article" id="revista-croissant">
+                <figure class="magazine-picture">
+                    <img src="img/revista-croissant.png" alt="Croissant dorado con capas visibles" loading="lazy" decoding="async" width="760" height="480" onerror="this.hidden=true">
+                </figure>
+                <div class="magazine-copy">
+                    <span class="eyebrow">Oficio</span>
+                    <h2>El trabajo detrás de un croissant</h2>
+                    <p class="magazine-lead">Tiempo, pliegues y paciencia: los detalles de una pieza de panadería.</p>
+                    <details class="magazine-details">
+                        <summary class="login-button"><span class="magazine-open">Leer artículo</span><span class="magazine-close">Cerrar artículo</span><span aria-hidden="true">↗</span></summary>
+                        <div class="magazine-body">
+                        <p>En un croissant, la fermentación y el laminado trabajan juntos. La masa con levadura se combina con mantequilla mediante pliegues sucesivos. El reposo entre los pliegues ayuda a que la masa sea más fácil de estirar.</p>
+                        <p>El resultado buscado es una corteza dorada y un interior con capas aireadas. La forma, el aroma de la mantequilla y la textura son parte del encanto de esta pieza.</p>
+                            <a href="boulangerie.html" class="magazine-catalog-link">Descubrir la boulangerie ↗</a>
+                        </div>
+                    </details>
+                </div>
+            </article>
+            <!-- temporadas: imagen opcional, añade tu fotografía en img/. -->
+            <article class="magazine-article" id="revista-temporadas">
+                <figure class="magazine-picture">
+                    <img src="img/revista-temporadas.png" alt="Frutas y postres de temporada" loading="lazy" decoding="async" width="760" height="480" onerror="this.hidden=true">
+                </figure>
+                <div class="magazine-copy">
+                    <span class="eyebrow">Temporada</span>
+                    <h2>La inspiración de las estaciones</h2>
+                    <p class="magazine-lead">Colores, aromas y combinaciones para una carta que cambia con el año.</p>
+                    <details class="magazine-details">
+                        <summary class="login-button"><span class="magazine-open">Leer artículo</span><span class="magazine-close">Cerrar artículo</span><span aria-hidden="true">↗</span></summary>
+                        <div class="magazine-body">
+                        <p>Cada estación ofrece nuevas posibilidades creativas. Las frutas aportan aromas y contrastes distintos según su variedad y disponibilidad local. La repostería puede jugar con esos cambios sin perder su identidad.</p>
+                        <p>Una edición especial puede partir de una combinación sencilla: un relleno de fruta, una crema de vainilla o un acabado de chocolate. Elegir una decoración que acompañe esos sabores permite dar personalidad a cada creación.</p>
+                            <a href="temporada.html" class="magazine-catalog-link">Descubrir la temporada ↗</a>
+                        </div>
+                    </details>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="temporada.html">De temporada</a>
+                <a href="comparador.html">Comparador</a>
+                <a href="personalizar.html">Personaliza tu pastel</a>
+                <a href="complementos.html">Complementos</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="revista.html" aria-current="page">Revista Sucré</a>
+                <a href="galeria.html">Galería</a>
+                <a href="recomendador.html">Recomendaciones</a>
+                <a href="bandejas.html">Bandejas personalizadas</a>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+                <a href="preguntas.html">Preguntas frecuentes</a>
+                <a href="reservas.html">Reservar mesa</a>
+                <a href="regalos.html">Tarjetas de regalo</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="perfil.html">Mi perfil</a>
+                <a href="listas.html">Listas de deseos</a>
+                <a href="club.html">Club Sucré</a>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
