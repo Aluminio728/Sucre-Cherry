@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Programa de fidelidad de demostración de Sucré Cherry.">
+    <title>Club Sucré | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top" class="club-page">
+    <!-- Encabezado compartido: carrito y cuenta conservan sus funciones. -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="club-main" id="club-page">
+        <section class="catalog-hero club-hero">
+            <a class="crumb" href="index.html">Inicio /</a>
+            <span class="eyebrow">LE CLUB SUCRÉ</span>
+            <h1>Club Sucré</h1>
+            <p>Descubre los beneficios de tu perfil de demostración.</p>
+            <span class="ornament" aria-hidden="true">✦</span>
+        </section>
+
+        <section class="club-panel" id="club-guest" hidden>
+            <h2>Accede a tu cuenta de prueba</h2>
+            <p>Inicia sesión con tu perfil de demostración para consultar tus puntos.</p>
+            <a href="iniciar-sesion.html" class="button">Iniciar sesión</a>
+            <a href="registrarse.html" class="login-button">Registrarse</a>
+        </section>
+
+        <div id="club-content" hidden>
+            <div class="club-layout">
+                <section class="club-panel club-membership">
+                    <span class="eyebrow">CARTE MEMBRE</span>
+                    <h2 id="club-level">Éclat</h2>
+                    <output id="club-points" aria-label="Puntos disponibles">0</output>
+                    <p>Puntos disponibles</p>
+                    <div class="club-progress-track">
+                        <progress id="club-progress" max="500" value="0" aria-label="Progreso de nivel"></progress>
+                    </div>
+                    <p><span id="club-earned">0</span> <span>Puntos históricos</span></p>
+                </section>
+                <section class="club-panel club-reward">
+                    <h2>Recompensa de prueba</h2>
+                    <strong class="club-reward-value">10%</strong>
+                    <p>Canjea 100 puntos por un cupón de un solo uso.</p>
+                    <button type="button" class="button" id="club-redeem" disabled>Canjear recompensa ↗</button>
+                    <p id="club-status" class="club-status" role="status"></p>
+                    <small>Los códigos no son acumulables y no tienen valor real.</small>
+                </section>
+            </div>
+
+            <section class="club-panel club-tiers">
+                <h2>Niveles del club</h2>
+                <div class="club-tier-grid">
+                    <article data-level="eclat"><h3>Éclat</h3><p>0 – 199</p><small>Puntos históricos</small></article>
+                    <article data-level="ambre"><h3>Ambre</h3><p>200 – 499</p><small>Puntos históricos</small></article>
+                    <article data-level="or"><h3>Or</h3><p>500+</p><small>Puntos históricos</small></article>
+                </div>
+            </section>
+
+            <section class="club-panel club-vouchers">
+                <h2>Mis recompensas</h2>
+                <p>Aplica un código disponible en el resumen del pedido de prueba.</p>
+                <p id="club-vouchers-empty">Aún no tienes recompensas.</p>
+                <div id="club-vouchers"></div>
+                <p id="club-voucher-status" class="club-status" role="status"></p>
+            </section>
+
+            <section class="club-panel club-history">
+                <h2>Movimientos de puntos</h2>
+                <p id="club-history-empty">Todavía no hay movimientos.</p>
+                <div id="club-history"></div>
+            </section>
+        </div>
+
+        <section class="club-note">
+            <p>Se acredita 1 punto ficticio por cada $100 del total simulado de los nuevos pedidos confirmados con una sesión de prueba activa. El saldo se guarda solamente en este navegador. No se realizan pagos ni se otorgan beneficios reales.</p>
+        </section>
+        <noscript><p>Activa JavaScript para consultar el club de demostración.</p></noscript>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="temporada.html">De temporada</a>
+                <a href="personalizar.html">Personaliza tu pastel</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+                <a href="preguntas.html">Preguntas frecuentes</a>
+                <a href="reservas.html">Reservar mesa</a>
+                <a href="regalos.html">Tarjetas de regalo</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="perfil.html">Mi perfil</a>
+                <a href="club.html" aria-current="page">Club Sucré</a>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

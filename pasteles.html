@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sucré Cherry, pastelería de inspiración francesa.">
+    <title>Pasteles | Sucré Cherry</title>
+
+    <!-- Estilos y funciones compartidas (incluido el carrito) -->
+    <link href="style.css" rel="stylesheet">
+    <script defer src="script.js"></script>
+</head>
+<body id="top">
+    <!-- 01. ENCABEZADO Y NAVEGACIÓN -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html">
+                <img src="img/logo.png" alt="Sucré Cherry">
+            </a>
+            <button aria-controls="menu" aria-expanded="false" class="menu-toggle" type="button">
+                Menú ☰
+            </button>
+            <nav aria-label="Menú principal" id="menu">
+                <a href="index.html">Inicio</a>
+                <a aria-current="page" href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <!-- El carrito se incorpora automáticamente desde script.js -->
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 02. PORTADA DEL CATÁLOGO -->
+        <section class="catalog-hero">
+            <a class="crumb" href="index.html">Inicio /</a>
+            <span class="eyebrow">LA COLLECTION</span>
+            <h1>Pasteles <em>Capas de encanto</em></h1>
+            <p>Una colección de sabores pensada para compartir.</p>
+            <span class="ornament">✦</span>
+        </section>
+
+        <!-- 03. CATÁLOGO: seis productos. Las clases existentes conservan el diseño y las animaciones. -->
+        <!-- Las rutas de las fotos nuevas son provisionales. Guarda las imágenes en img/. -->
+        <section class="product-grid">
+            <!-- Producto 01: Milhojas de frutos rojos -->
+            <article class="product reveal">
+                <div class="product-visual">
+                    <img src="img/milojas.png" alt="Milhojas de frutos rojos">
+                </div>
+                <div class="product-info">
+                    <span class="eyebrow">CRÉATION 01</span>
+                    <h3>Milhojas de frutos rojos</h3>
+                    <p>Capas crujientes, crema y un toque de frutos rojos.</p>
+                    <p class="price">$5.490</p>
+                    <a class="login-button" href="contacto.html?producto=pasteles-1">
+                        Consultar disponibilidad ↗
+                    </a>
+                </div>
+            </article>
+            <!-- Producto 02: Chocolate intenso -->
+            <article class="product reveal">
+                <div class="product-visual">
+                    <img src="img/pastel.png" alt="Chocolate intenso">
+                    <div aria-hidden="true" class="dessert-art pasteles art-1">
+                        <span>◇</span>
+                        <i></i>
+                        <b></b>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="eyebrow">CRÉATION 02</span>
+                    <h3>Chocolate intenso</h3>
+                    <p>Una propuesta para quienes disfrutan del cacao.</p>
+                    <p class="price">$4.990</p>
+                    <a class="login-button" href="contacto.html?producto=pasteles-2">
+                        Consultar disponibilidad ↗
+                    </a>
+                </div>
+            </article>
+            <!-- Producto 03: Vainilla y frutos rojos -->
+            <article class="product reveal">
+                <div class="product-visual">
+                    <img src="img/vainilla.png" alt="Vainilla y frutos rojos">
+                    <div aria-hidden="true" class="dessert-art pasteles art-2">
+                        <span>❋</span>
+                        <i></i>
+                        <b></b>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <span class="eyebrow">CRÉATION 03</span>
+                    <h3>Vainilla y frutos rojos</h3>
+                    <p>Un clásico delicado para celebraciones.</p>
+                    <p class="price">$3.290</p>
+                    <a class="login-button" href="contacto.html?producto=pasteles-3">
+                        Consultar disponibilidad ↗
+                    </a>
+                </div>
+            </article>
+            <!-- Producto 04: Cheesecake de frambuesa -->
+            <article class="product reveal">
+                <div class="product-visual">
+                    <img src="img/cheesecake-frambuesa.png" alt="Cheesecake de frambuesa">
+                </div>
+                <div class="product-info">
+                    <span class="eyebrow">CRÉATION 04</span>
+                    <h3>Cheesecake de frambuesa</h3>
+                    <p>Crema de queso sobre una base crujiente con frambuesas.</p>
+                    <p class="price">$4.990</p>
+                    <a class="login-button" href="contacto.html?producto=pasteles-4">
+                        Consultar disponibilidad ↗
+                    </a>
+                </div>
+            </article>
+            <!-- Producto 05: Tarta de limón -->
+            <article class="product reveal">
+                <div class="product-visual">
+                    <img src="img/tarta-limon.png" alt="Tarta de limón">
+                </div>
+                <div class="product-info">
+                    <span class="eyebrow">CRÉATION 05</span>
+                    <h3>Tarta de limón</h3>
+                    <p>Crema de limón y un delicado acabado de merengue.</p>
+                    <p class="price">$4.490</p>
+                    <a class="login-button" href="contacto.html?producto=pasteles-5">
+                        Consultar disponibilidad ↗
+                    </a>
+                </div>
+            </article>
+            <!-- Producto 06: Ópera de chocolate y café -->
+            <article class="product reveal">
+                <div class="product-visual">
+                    <img src="img/opera.png" alt="Ópera de chocolate y café">
+                </div>
+                <div class="product-info">
+                    <span class="eyebrow">CRÉATION 06</span>
+                    <h3>Ópera de chocolate y café</h3>
+                    <p>Finas capas de bizcocho, café y chocolate.</p>
+                    <p class="price">$5.990</p>
+                    <a class="login-button" href="contacto.html?producto=pasteles-6">
+                        Consultar disponibilidad ↗
+                    </a>
+                </div>
+            </article>
+        </section>
+
+        <!-- 04. PEDIDOS ESPECIALES -->
+        <section class="about reveal">
+            <h2>¿Algo especial en mente?</h2>
+            <p>Cuéntanos tu idea y consulta las opciones disponibles.</p>
+            <a class="button" href="contacto.html">Contactar</a>
+        </section>
+    </main>
+
+    <!-- 05. PIE DE PÁGINA -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img alt="Sucré Cherry" src="img/logo.png" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+                <a href="recuperacion.html">Recuperar contraseña</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

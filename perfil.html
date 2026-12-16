@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Tu perfil de demostración de Sucré Cherry.">
+    <title>Mi cuenta | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top">
+    <!-- Encabezado compartido -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="profile-page" id="profile">
+        <section class="profile-intro">
+            <span class="eyebrow">SUCRÉ CHERRY</span>
+            <h1>Mi cuenta</h1>
+            <p>Tu espacio personal de demostración.</p>
+        </section>
+
+        <!-- Si no hay sesión de prueba -->
+        <section class="profile-card profile-guest" id="profile-guest" hidden>
+            <h2>Bienvenido a la maison</h2>
+            <p>Accede con tu perfil de demostración para editar tu alias y consultar tus favoritos.</p>
+            <div class="profile-actions">
+                <a class="button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="login-button" href="registrarse.html">Crear perfil</a>
+            </div>
+        </section>
+
+        <div class="profile-layout" id="profile-content" hidden>
+            <!-- Alias y avatares ficticios: no se solicitan datos reales. -->
+            <section class="profile-card profile-settings">
+                <div class="profile-identity">
+                    <div class="profile-avatar" id="profile-avatar-preview" aria-hidden="true">🍒</div>
+                    <div>
+                        <h2 id="profile-greeting">Mi perfil</h2>
+                        <small>Perfil local de demostración</small>
+                    </div>
+                </div>
+                <form id="profile-form">
+                    <label for="profile-alias">Alias ficticio</label>
+                    <input id="profile-alias" type="text" maxlength="32" required autocomplete="off">
+                    <fieldset class="profile-avatars">
+                        <legend>Elige tu avatar</legend>
+                        <label><input type="radio" name="avatar" value="cherry"><span aria-hidden="true">🍒</span><span class="sucre-sr-only">Cerezas</span></label>
+                        <label><input type="radio" name="avatar" value="croissant"><span aria-hidden="true">🥐</span><span class="sucre-sr-only">Croissant</span></label>
+                        <label><input type="radio" name="avatar" value="cake"><span aria-hidden="true">🍰</span><span class="sucre-sr-only">Pastel</span></label>
+                        <label><input type="radio" name="avatar" value="flower"><span aria-hidden="true">🌷</span><span class="sucre-sr-only">Tulipán</span></label>
+                        <label><input type="radio" name="avatar" value="star"><span aria-hidden="true">✦</span><span class="sucre-sr-only">Estrella</span></label>
+                    </fieldset>
+                    <button class="button" type="submit">Guardar cambios</button>
+                    <p class="status" id="profile-status" role="status"></p>
+                </form>
+                <button class="login-button profile-logout" id="profile-logout" type="button">Cerrar sesión</button>
+                <p class="profile-note">Este perfil vive únicamente en este navegador. No es una cuenta segura ni solicita contraseñas.</p>
+            </section>
+
+            <div class="profile-main">
+                <!-- Favoritos guardados desde las tarjetas del catálogo -->
+                <section class="profile-card" id="favoritos">
+                    <div class="profile-section-heading">
+                        <h2>Mis favoritos</h2>
+                        <span id="profile-favorite-count" class="profile-count"></span>
+                    </div>
+                    <div id="profile-favorites"></div>
+                    <p class="profile-empty" id="profile-favorites-empty">Todavía no tienes favoritos. Marca un corazón en cualquier producto.</p>
+                    <a class="profile-link" href="index.html#coleccion">Explorar colecciones ↗</a>
+                </section>
+
+                <!-- Solo se guardan pedidos simulados confirmados con sesión activa -->
+                <section class="profile-card" id="pedidos">
+                    <div class="profile-section-heading">
+                        <h2>Mis pedidos</h2>
+                        <span id="profile-order-count" class="profile-count"></span>
+                    </div>
+                    <div id="profile-orders"></div>
+                    <p class="profile-empty" id="profile-orders-empty">Aún no tienes pedidos de prueba.</p>
+                    <p class="profile-note">Historial de las simulaciones realizadas con el perfil activo.</p>
+                    <button class="login-button" type="button" id="profile-clear-orders" hidden>Vaciar historial</button>
+                    <div id="profile-clear-confirm" hidden>
+                        <p class="profile-note">¿Eliminar todos los pedidos de prueba guardados en este navegador?</p>
+                        <div class="profile-actions">
+                            <button type="button" class="button" id="profile-clear-yes">Eliminar historial</button>
+                            <button type="button" class="login-button" id="profile-clear-no">Cancelar</button>
+                        </div>
+                    </div>
+                    <p class="status" id="profile-history-status" role="status"></p>
+                </section>
+            </div>
+        </div>
+        <noscript><p>Activa JavaScript para acceder al perfil de demostración.</p></noscript>
+    </main>
+
+    <!-- Pie de página compartido -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="perfil.html">Mi perfil</a>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

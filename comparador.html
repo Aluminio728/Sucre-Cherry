@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Comparador de productos de Sucré Cherry.">
+    <title>Comparador | Sucré Cherry</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body id="top" class="compare-page">
+    <!-- Encabezado compartido: carrito y cuenta conservan sus funciones. -->
+    <header class="header">
+        <div class="nav-wrap">
+            <a class="logo" href="index.html"><img src="img/logo.png" alt="Sucré Cherry"></a>
+            <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false">Menú ☰</button>
+            <nav id="menu" aria-label="Menú principal">
+                <a href="index.html">Inicio</a>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <div class="account">
+                <a class="login-button" href="iniciar-sesion.html">Iniciar sesión</a>
+                <a class="button" href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="compare-main" id="compare-page">
+        <section class="catalog-hero compare-hero">
+            <a class="crumb" href="index.html#coleccion">Inicio /</a>
+            <span class="eyebrow">À VOUS DE CHOISIR</span>
+            <h1>Compara tus favoritos</h1>
+            <p>Consulta hasta tres productos del catálogo para encontrar tu próxima elección.</p>
+            <span class="ornament" aria-hidden="true">✦</span>
+        </section>
+        <section class="compare-page-controls">
+            <a class="login-button" href="index.html#coleccion">← Explorar colecciones</a>
+            <button type="button" class="login-button" id="compare-clear" hidden>Vaciar comparador</button>
+        </section>
+        <div id="compare-confirm" class="compare-confirm" hidden>
+            <p>¿Quitar todos los productos del comparador?</p>
+            <button type="button" class="login-button" id="compare-cancel">Conservar selección</button>
+            <button type="button" class="button" id="compare-yes">Sí, vaciar comparador</button>
+        </div>
+        <p id="compare-status" class="compare-status" role="status"></p>
+        <section class="compare-empty" id="compare-empty" hidden>
+            <h2>Aún no has seleccionado productos.</h2>
+            <p>Usa el botón Comparar en las tarjetas del catálogo.</p>
+            <a class="button" href="pasteles.html">Explorar pasteles ↗</a>
+        </section>
+        <div id="compare-grid" class="compare-grid" aria-label="Productos seleccionados"></div>
+        <p class="compare-note">Los precios corresponden a la presentación indicada. Si se trata de una bandeja, el importe pertenece a la bandeja completa.</p>
+        <noscript><p>Activa JavaScript para utilizar el comparador.</p></noscript>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html"><img src="img/logo.png" alt="Sucré Cherry" width="190"></a>
+                <p>Pequeños placeres, grandes recuerdos. Repostería de inspiración francesa.</p>
+            </div>
+            <div>
+                <h3>Colecciones</h3>
+                <a href="pasteles.html">Pasteles</a>
+                <a href="cupcakes.html">Cupcakes</a>
+                <a href="eclairs.html">Éclairs</a>
+                <a href="boulangerie.html">Boulangerie</a>
+                <a href="sorpresas.html">Cajas sorpresa</a>
+                <a href="temporada.html">De temporada</a>
+                <a href="comparador.html" aria-current="page">Comparador</a>
+                <a href="personalizar.html">Personaliza tu pastel</a>
+            </div>
+            <div>
+                <h3>La maison</h3>
+                <a href="index.html#fundadores">Fundadores</a>
+                <a href="index.html#resenas">Reseñas</a>
+                <a href="contacto.html">Contacto y pedidos</a>
+                <a href="preguntas.html">Preguntas frecuentes</a>
+                <a href="reservas.html">Reservar mesa</a>
+                <a href="regalos.html">Tarjetas de regalo</a>
+            </div>
+            <div>
+                <h3>Tu cuenta</h3>
+                <a href="perfil.html">Mi perfil</a>
+                <a href="club.html">Club Sucré</a>
+                <a href="iniciar-sesion.html">Iniciar sesión</a>
+                <a href="registrarse.html">Registrarse</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>© 2023 Sucré Cherry. Todos los derechos reservados.</small>
+            <a href="#top">Volver arriba ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
